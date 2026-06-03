@@ -364,6 +364,8 @@ main{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,56px)}
   position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
   max-width:760px;margin:0 auto;
 }
+.contact-grid.single{grid-template-columns:1fr;max-width:420px}
+.contact-grid.single .contact-item{padding:34px 28px}
 .contact-item{
   display:flex;flex-direction:column;align-items:center;gap:8px;
   padding:28px 20px;border:1px solid var(--border);border-radius:16px;
